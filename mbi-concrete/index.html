@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en" data-kind="build">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>MBI Concrete Construction | Effingham, IL</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: plain-spoken, local, trustworthy small-town trade
+   IDEA: the truck door / shop sign — name, number, one promise
+   PICTURE: layered scene of the work (warm home in winter / service bay)
+   COLOUR and TYPE: brand red/blue dominant, deep support, warm accent; bold display + Inter
+   LAYOUT: call-first hero, services grid, why-us, hours+map, contact */
+:root{color-scheme:light dark;--c1:#5a6470;--c2:#1d2329;--c3:#f2a900;
+--bg:light-dark(#f5f4f1,#111417);--ink:light-dark(#16181b,#eef0f2);--mute:light-dark(#555b63,#a9b0b8);
+--card:light-dark(#fff,#1a1f26);--line:light-dark(#e3e0da,#2a3039)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.brand{font-family:"Archivo",Inter,sans-serif;line-height:1.05;text-wrap:balance;margin:0}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.preview{background:#111;color:#f5f5f5;font-size:13px;text-align:center;padding:8px 16px}
+.preview b{color:var(--c3)}
+header{position:sticky;top:0;z-index:5;background:var(--c2);color:#fff}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px max(5vw,16px);flex-wrap:wrap}
+.brand{font-size:22px;font-weight:800;letter-spacing:.2px}
+nav{display:flex;gap:20px;flex-wrap:wrap;font-size:15px}
+nav a{text-decoration:none;opacity:.85}nav a:hover{opacity:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:10px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:16px}
+.btn.call{background:var(--c3);color:#111}
+.btn.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.5)}
+.btn:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--c3);outline-offset:2px}
+.hero{background:var(--c1);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(36px,5.2vw,58px);font-weight:800}
+.hero p{font-size:18px;max-width:34em;opacity:.95;margin:18px 0 24px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.stars{margin-top:22px;display:flex;align-items:center;gap:10px;font-size:15px}
+.stars span{color:var(--c3);font-size:20px;letter-spacing:2px}
+.scene{width:100%;aspect-ratio:5/4;border-radius:18px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.3)}
+.scene svg{display:block;width:100%;height:100%}
+[data-kind=hvac] .auto,[data-kind=hvac] .build,[data-kind=auto] .hvac,[data-kind=auto] .build,[data-kind=build] .hvac,[data-kind=build] .auto{display:none}
+.badges{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:center;font-weight:600}
+.badges li::before{content:"✓";color:var(--c1);margin-right:8px;font-weight:800}
+.badgeband{background:var(--card);border-bottom:1px solid var(--line);padding-block:18px}
+h2{font-size:clamp(30px,3.6vw,42px);font-weight:800;margin-bottom:8px}
+.sub{color:var(--mute);margin:0 0 28px;max-width:40em}
+.grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.grid li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.grid h3{font-size:22px;font-weight:700;margin-bottom:6px;color:var(--c1)}
+:root[data-theme=dark] .grid h3{color:var(--c3)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .grid h3{color:var(--c3)}}
+.grid p{margin:0;color:var(--mute)}
+.why{background:var(--c2);color:#fff}
+.why .cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:22px}
+.why .big{font-family:"Archivo",sans-serif;font-size:clamp(40px,5vw,60px);font-weight:800;color:var(--c3);line-height:1}
+.why p{opacity:.88;margin:8px 0 0}
+.visit .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}
+table{width:100%;border-collapse:collapse;margin:12px 0 20px}
+td{padding:12px 0;border-bottom:1px solid var(--line)}td:last-child{text-align:right;white-space:nowrap}
+.addr{font-size:18px;font-weight:600}
+form{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;display:grid;gap:14px}
+label{display:grid;gap:6px;font-weight:500;font-size:15px}
+input,textarea{font:inherit;font-size:16px;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+textarea{min-height:110px;resize:vertical}
+form .btn{background:var(--c1);color:#fff}
+.note{display:none;padding:12px 14px;border-radius:10px;background:color-mix(in srgb,var(--c3) 25%,transparent);font-size:15px}
+.note.on{display:block}
+footer{background:#0c0d0f;color:#c9ccd1;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+.callbar{display:none}
+@media(max-width:860px){.hero .wrap,.visit .wrap{grid-template-columns:minmax(0,1fr)}.why .cols{grid-template-columns:minmax(0,1fr)}nav{display:none}}
+@media(max-width:600px){.callbar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:9;padding:10px 16px;background:var(--c2)}.callbar .btn{flex:1}body{padding-bottom:70px}header .btn{display:none}}
+@media(prefers-reduced-motion:no-preference){.glow{animation:pulse 4s ease-in-out infinite}@keyframes pulse{50%{opacity:.55}}}
+</style>
+</head>
+<body>
+<div class="preview">Concept preview made for <b>MBI Concrete Construction</b> by Prairie Web Studio. This is not the business's official website.</div>
+
+<header><div class="wrap">
+  <div class="brand">MBI Concrete Construction</div>
+  <nav><a href="#services">Services</a><a href="#why">Why us</a><a href="#visit">Hours &amp; location</a><a href="#contact">Contact</a></nav>
+  <a class="btn call" href="tel:+12178682824">Call (217) 868-2824</a>
+</div></header>
+
+<section class="hero band"><div class="wrap">
+  <div>
+    <h1>From bare ground to finished concrete.</h1>
+    <p>Effingham concrete and site construction for over 45 years. MBI takes residential and commercial projects from a green field all the way to the finished pour.</p>
+    <div class="cta">
+      <a class="btn call" href="tel:+12178682824">Call (217) 868-2824</a>
+      <a class="btn ghost" href="#contact">Request service</a>
+    </div>
+    <div class="stars"><span>★★★★★</span><b>4.4</b> average from 18 Google reviews</div>
+  </div>
+  <div class="scene" role="img" aria-label="Illustration">
+    <svg class="hvac" viewBox="0 0 500 400" preserveAspectRatio="xMidYMid slice">
+      <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d2b4a"/><stop offset="1" stop-color="#46608c"/></linearGradient>
+      <radialGradient id="warm" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffd27a"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient></defs>
+      <rect width="500" height="400" fill="url(#sky)"/>
+      <g fill="#fff" opacity=".8"><circle cx="60" cy="50" r="2"/><circle cx="140" cy="90" r="1.6"/><circle cx="420" cy="60" r="2"/><circle cx="340" cy="30" r="1.4"/><circle cx="250" cy="70" r="1.8"/><circle cx="470" cy="130" r="1.5"/><circle cx="30" cy="150" r="1.4"/></g>
+      <circle cx="405" cy="80" r="26" fill="#f2efe6"/>
+      <path d="M0 300 Q120 270 250 292 T500 285 V400 H0Z" fill="#e8eef6"/>
+      <path d="M0 330 Q150 310 300 328 T500 322 V400 H0Z" fill="#fff"/>
+      <rect x="140" y="190" width="230" height="130" fill="#7a4b33"/>
+      <rect x="140" y="190" width="230" height="10" fill="#5e3826"/>
+      <path d="M120 196 L255 110 L390 196Z" fill="#2b2f36"/>
+      <path d="M120 196 L255 110 L390 196" fill="none" stroke="#fff" stroke-width="7" stroke-linejoin="round"/>
+      <rect x="315" y="125" width="26" height="50" fill="#5e3826"/>
+      <g fill="#cfd8e4" opacity=".7"><circle cx="328" cy="110" r="9"/><circle cx="338" cy="92" r="12"/><circle cx="352" cy="70" r="15"/></g>
+      <circle cx="200" cy="245" r="70" fill="url(#warm)" class="glow"/>
+      <circle cx="315" cy="245" r="70" fill="url(#warm)" class="glow"/>
+      <rect x="175" y="220" width="50" height="46" rx="3" fill="#ffd27a"/><path d="M200 220v46M175 243h50" stroke="#7a4b33" stroke-width="4"/>
+      <rect x="290" y="220" width="50" height="46" rx="3" fill="#ffd27a"/><path d="M315 220v46M290 243h50" stroke="#7a4b33" stroke-width="4"/>
+      <rect x="238" y="250" width="36" height="70" rx="3" fill="#5a6470"/><circle cx="266" cy="287" r="3" fill="#f4d27a"/>
+      <rect x="385" y="285" width="52" height="40" rx="4" fill="#c9d1db"/><rect x="391" y="291" width="40" height="28" rx="14" fill="none" stroke="#8a95a3" stroke-width="3"/>
+    </svg>
+    <svg class="build" viewBox="0 0 500 400" preserveAspectRatio="xMidYMid slice">
+      <defs><linearGradient id="sky2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8ec5ea"/><stop offset="1" stop-color="#e8f3fb"/></linearGradient></defs>
+      <rect width="500" height="400" fill="url(#sky2)"/>
+      <circle cx="420" cy="70" r="30" fill="#ffd76a"/>
+      <path d="M0 250 Q140 230 280 246 T500 240 V400 H0Z" fill="#8a6b4c"/>
+      <path d="M0 280 H500 V400 H0Z" fill="#6f553c"/>
+      <path d="M40 300 L300 300 L330 330 L70 330Z" fill="#c9c6bf"/><path d="M70 330 L330 330 L330 340 L70 340Z" fill="#a9a59c"/>
+      <path d="M60 296 L300 296" stroke="#e9e6df" stroke-width="3"/>
+      <g transform="translate(300 210)">
+        <rect x="0" y="40" width="160" height="50" rx="6" fill="#f2a900"/>
+        <rect x="118" y="10" width="46" height="60" rx="6" fill="#f2a900"/><rect x="126" y="18" width="30" height="22" rx="3" fill="#a9d1ec"/>
+        <ellipse cx="62" cy="34" rx="58" ry="34" fill="#d8d6d1" transform="rotate(-14 62 34)"/>
+        <path d="M14 46 Q62 20 112 22" stroke="#b9b6ae" stroke-width="5" fill="none"/>
+        <path d="M-6 70 L-40 98" stroke="#555" stroke-width="7" stroke-linecap="round"/>
+        <circle cx="30" cy="94" r="16" fill="#1d1d1d"/><circle cx="30" cy="94" r="6" fill="#999"/>
+        <circle cx="80" cy="94" r="16" fill="#1d1d1d"/><circle cx="80" cy="94" r="6" fill="#999"/>
+        <circle cx="140" cy="94" r="16" fill="#1d1d1d"/><circle cx="140" cy="94" r="6" fill="#999"/>
+      </g>
+      <g fill="#f2a900"><path d="M30 290 l14 -40 l14 40z"/><path d="M380 360 l10 -28 l10 28z" opacity=".9"/></g>
+    </svg>
+    <svg class="auto" viewBox="0 0 500 400" preserveAspectRatio="xMidYMid slice">
+      <rect width="500" height="400" fill="#2a2d33"/>
+      <rect x="0" y="0" width="500" height="70" fill="#1d2329"/>
+      <text x="250" y="46" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="800" font-size="30" fill="#f2a900">SERVICE BAY 1</text>
+      <rect x="40" y="90" width="420" height="230" fill="#3a3e46"/>
+      <g stroke="#2f3239" stroke-width="3">
+        <line x1="40" y1="128" x2="460" y2="128"/><line x1="40" y1="166" x2="460" y2="166"/><line x1="40" y1="204" x2="460" y2="204"/></g>
+      <rect x="0" y="320" width="500" height="80" fill="#55585e"/>
+      <path d="M0 320h500" stroke="#f2a900" stroke-width="6" stroke-dasharray="26 18"/>
+      <ellipse cx="250" cy="312" rx="170" ry="12" fill="#000" opacity=".35"/>
+      <path d="M95 290 Q100 240 160 232 L205 196 Q220 186 250 186 L320 186 Q345 186 360 204 L392 232 Q420 236 420 270 L420 296 L95 296Z" fill="#5a6470"/>
+      <path d="M215 200 L250 196 L250 232 L180 232Z M262 196 L315 196 Q332 196 342 210 L360 232 L262 232Z" fill="#a9d1ec"/>
+      <path d="M95 280h325" stroke="#000" stroke-opacity=".25" stroke-width="4"/>
+      <circle cx="170" cy="298" r="30" fill="#151515"/><circle cx="170" cy="298" r="13" fill="#aaa"/>
+      <circle cx="350" cy="298" r="30" fill="#151515"/><circle cx="350" cy="298" r="13" fill="#aaa"/>
+      <rect x="404" y="246" width="16" height="10" rx="3" fill="#ffe7a3" class="glow"/>
+      <g transform="translate(60 105)" fill="#cfd3d9"><rect width="70" height="10" rx="3"/><rect y="22" width="50" height="10" rx="3"/><rect y="44" width="60" height="10" rx="3"/></g>
+      <g transform="translate(380 102)"><rect width="60" height="78" rx="6" fill="#f2a900"/><circle cx="30" cy="30" r="14" fill="none" stroke="#1b1b1d" stroke-width="5"/><rect x="12" y="54" width="36" height="8" rx="3" fill="#1b1b1d"/></g>
+    </svg>
+  </div>
+</div></section>
+
+<div class="badgeband band"><ul class="badges wrap"><li>45+ years in the Effingham area</li><li>Residential &amp; commercial</li><li>Green field to finished site</li></ul></div>
+
+<section id="services" class="band"><div class="wrap">
+  <h2>What we do</h2>
+  <p class="sub">Call or send a request, and we'll get back to you during business hours.</p>
+  <ul class="grid"><li><h3>Concrete construction</h3><p>Residential and commercial concrete work.</p></li><li><h3>Site development</h3><p>Taking a project from bare ground to a build-ready site.</p></li><li><h3>Full project delivery</h3><p>One local team from the first quote to the final pour.</p></li></ul>
+</div></section>
+
+<section id="why" class="why band"><div class="wrap">
+  <h2>Why Effingham calls MBI</h2>
+  <div class="cols">
+    <div><div class="big">4.4★</div><p>Average rating across 18 Google reviews.</p></div>
+    <div><div class="big">Local</div><p>Based right here in Effingham County, not a call center.</p></div>
+    <div><div class="big">Straight</div><p>Clear explanations and options before any work starts.</p></div>
+  </div>
+</div></section>
+
+<section id="visit" class="visit band"><div class="wrap">
+  <div>
+    <h2>Hours &amp; location</h2>
+    <p class="addr">10225 IL-33, Effingham, IL 62401</p>
+    <table><tr><td>Office</td><td>Call (217) 868-2824</td></tr></table>
+    <div class="cta">
+      <a class="btn call" href="tel:+12178682824">Call (217) 868-2824</a>
+      <a class="btn" style="background:var(--c2);color:#fff" href="https://www.google.com/maps/search/?api=1&query=10225+IL-33,+Effingham,+IL+62401">Get directions</a>
+    </div>
+  </div>
+  <form id="contact" novalidate>
+    <h2 style="font-size:30px">Request service</h2>
+    <label>Name<input id="n" autocomplete="name" required></label>
+    <label>Phone<input id="p" type="tel" autocomplete="tel" required></label>
+    <label>What do you need help with?<textarea id="m" required></textarea></label>
+    <button class="btn" type="submit">Send request</button>
+    <div class="note" id="note" role="status"></div>
+  </form>
+</div></section>
+
+<footer class="band"><div class="wrap">
+  <div>© MBI Concrete Construction · 10225 IL-33, Effingham, IL 62401 · (217) 868-2824</div>
+  <div>Concept preview by Prairie Web Studio</div>
+</div></footer>
+
+<div class="callbar"><a class="btn call" href="tel:+12178682824">Call (217) 868-2824</a></div>
+
+<script>
+{
+  const f=document.getElementById('contact'),note=document.getElementById('note');
+  f.addEventListener('submit',ev=>{
+    ev.preventDefault();
+    const ok=['n','p','m'].every(id=>document.getElementById(id).value.trim());
+    note.textContent=ok?'Preview only: on the live site, this request goes straight to your inbox and phone.':'Please fill in your name, phone and what you need.';
+    note.classList.add('on');
+  });
+}
+</script>
+</body>
+</html>
