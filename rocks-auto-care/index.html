@@ -44,6 +44,7 @@ nav a{text-decoration:none;opacity:.85}nav a:hover{opacity:1}
 .scene{width:100%;aspect-ratio:5/4;border-radius:18px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.3)}
 .scene svg{display:block;width:100%;height:100%}
 [data-kind=hvac] .auto,[data-kind=hvac] .build,[data-kind=auto] .hvac,[data-kind=auto] .build,[data-kind=build] .hvac,[data-kind=build] .auto{display:none}
+[data-kind=salon] .hvac,[data-kind=salon] .auto,[data-kind=salon] .build,[data-kind=hvac] .salon,[data-kind=auto] .salon,[data-kind=build] .salon{display:none}
 .badges{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:center;font-weight:600}
 .badges li::before{content:"✓";color:var(--c1);margin-right:8px;font-weight:800}
 .badgeband{background:var(--card);border-bottom:1px solid var(--line);padding-block:18px}
@@ -138,6 +139,18 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
         <circle cx="140" cy="94" r="16" fill="#1d1d1d"/><circle cx="140" cy="94" r="6" fill="#999"/>
       </g>
       <g fill="#f2a900"><path d="M30 290 l14 -40 l14 40z"/><path d="M380 360 l10 -28 l10 28z" opacity=".9"/></g>
+    </svg>
+    <svg class="salon" viewBox="0 0 500 400" preserveAspectRatio="xMidYMid slice">
+      <rect width="500" height="400" fill="#f3e6e1"/>
+      <rect x="0" y="300" width="500" height="100" fill="#d9c2b8"/>
+      <g opacity=".35" fill="#c8341b"><rect x="30" y="40" width="10" height="250"/><rect x="460" y="40" width="10" height="250"/></g>
+      <ellipse cx="250" cy="150" rx="95" ry="115" fill="#fff" stroke="#ffc531" stroke-width="10"/>
+      <ellipse cx="250" cy="150" rx="80" ry="100" fill="#dfeef3"/>
+      <path d="M200 120 Q250 60 300 120" stroke="#fff" stroke-width="8" fill="none" opacity=".7"/>
+      <rect x="185" y="250" width="130" height="70" rx="20" fill="#c8341b"/>
+      <rect x="175" y="300" width="150" height="22" rx="10" fill="#1b1b1d"/>
+      <rect x="243" y="322" width="14" height="40" fill="#8f8f8f"/><ellipse cx="250" cy="366" rx="50" ry="9" fill="#8f8f8f"/>
+      <g transform="translate(372 210)"><rect width="70" height="10" rx="4" fill="#1b1b1d"/><rect x="8" y="-34" width="14" height="34" rx="4" fill="#ffc531"/><rect x="28" y="-26" width="12" height="26" rx="4" fill="#c8341b"/><rect x="46" y="-40" width="14" height="40" rx="4" fill="#fff"/></g>
     </svg>
     <svg class="auto" viewBox="0 0 500 400" preserveAspectRatio="xMidYMid slice">
       <rect width="500" height="400" fill="#2a2d33"/>
